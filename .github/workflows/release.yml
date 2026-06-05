@@ -18,7 +18,7 @@ jobs:
         with:
           node-version: ${{ matrix.node-version }}
       - name: Install dependencies
-        run: npm install --production=true --ignore-scripts
+        run: npm ci
       - name: Build
         run: npm run build
       - name: Set NPM environment
