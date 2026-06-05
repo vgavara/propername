@@ -1,0 +1,26 @@
+name: Pull Requests CI
+
+on:
+  pull_request:
+    branches:
+      - master
+      - stable
+
+jobs:
+  build_test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        node-version: [24.x]
+    steps:
+      - uses: actions/checkout@v6
+      - name: Use Node.js ${{ matrix.node-version }}
+        uses: actions/setup-node@v6
+        with:
+          node-version: ${{ matrix.node-version }}
+      - name: Install dependencies
+        run: npm ci --ignore-scripts
+      - name: Transpile code
+        run: npm run build
+      - name: Run unit tests
+        run: npm test
