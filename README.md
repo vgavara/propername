@@ -1,6 +1,6 @@
 # propername
 
-A modern, TypeScript-first npm package for proper name casing of human names written in Latin script. Zero runtime dependencies, dual ESM + CJS output, MIT licensed.
+A modern, TypeScript-first npm package for sanitizing and proper casing of human names written in Latin script. Zero runtime dependencies, dual ESM + CJS output, MIT licensed.
 
 A drop-in spiritual replacement for the abandoned [`namecase`](https://www.npmjs.com/package/namecase) package.
 

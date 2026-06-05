@@ -1,7 +1,7 @@
 {
   "name": "propername",
   "version": "0.1.0",
-  "description": "TypeScript library for proper name casing of human names in Latin script",
+  "description": "TypeScript library for sanitizing and proper casing of human names in Latin script — zero dependencies, dual ESM/CJS, MIT licensed",
   "sideEffects": false,
   "main": "./lib/index.js",
   "module": "./lib/index.mjs",
