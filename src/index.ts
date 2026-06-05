@@ -1,0 +1,2 @@
+export { toNameCase } from './namecase';
+
